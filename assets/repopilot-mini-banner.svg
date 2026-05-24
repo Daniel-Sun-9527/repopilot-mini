@@ -1,0 +1,76 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#07111F"/>
+      <stop offset="0.48" stop-color="#10233B"/>
+      <stop offset="1" stop-color="#071A14"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="146" y1="108" x2="1107" y2="531" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="0.52" stop-color="#22C55E"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-opacity="0.28"/>
+    </filter>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    </style>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <path d="M0 0H1280V640H0V0Z" fill="url(#accent)" opacity="0.08"/>
+  <g opacity="0.18" class="mono" font-size="18" fill="#E5E7EB">
+    <text x="70" y="92">tool_router.json</text>
+    <text x="922" y="128">sandbox: enabled</text>
+    <text x="84" y="558">max_steps = 4</text>
+    <text x="932" y="552">pytest: 7 passed</text>
+  </g>
+  <rect x="84" y="82" width="1112" height="476" rx="28" fill="#0B1220" stroke="#334155" stroke-width="2" filter="url(#shadow)"/>
+  <g transform="translate(128 124)">
+    <text class="sans" x="0" y="0" fill="#F8FAFC" font-size="66" font-weight="800">RepoPilot Mini</text>
+    <text class="sans" x="0" y="54" fill="#C7D2FE" font-size="24" font-weight="600">Cautious CLI Coding Agent for Enterprise Engineering Workflows</text>
+    <g transform="translate(0 104)">
+      <rect width="388" height="216" rx="18" fill="#111827" stroke="#475569"/>
+      <text class="mono" x="24" y="38" fill="#93C5FD" font-size="18">$ repopilot ask-loop</text>
+      <text class="mono" x="24" y="78" fill="#E5E7EB" font-size="17">Step 1  list_files</text>
+      <text class="mono" x="24" y="110" fill="#E5E7EB" font-size="17">Step 2  read_file</text>
+      <text class="mono" x="24" y="142" fill="#E5E7EB" font-size="17">Step 3  final_answer</text>
+      <rect x="24" y="166" width="196" height="26" rx="13" fill="#064E3B"/>
+      <text class="sans" x="40" y="185" fill="#BBF7D0" font-size="14" font-weight="700">traceable by design</text>
+    </g>
+    <g transform="translate(454 104)">
+      <rect width="252" height="216" rx="18" fill="#0F172A" stroke="#475569"/>
+      <text class="sans" x="24" y="38" fill="#F8FAFC" font-size="22" font-weight="800">Agent Core</text>
+      <circle cx="50" cy="78" r="9" fill="#38BDF8"/>
+      <text class="sans" x="74" y="84" fill="#E5E7EB" font-size="17">JSON Router</text>
+      <circle cx="50" cy="116" r="9" fill="#22C55E"/>
+      <text class="sans" x="74" y="122" fill="#E5E7EB" font-size="17">Tool Validator</text>
+      <circle cx="50" cy="154" r="9" fill="#F59E0B"/>
+      <text class="sans" x="74" y="160" fill="#E5E7EB" font-size="17">Observation Loop</text>
+    </g>
+    <g transform="translate(772 104)">
+      <rect width="292" height="216" rx="18" fill="#111827" stroke="#475569"/>
+      <text class="sans" x="24" y="38" fill="#F8FAFC" font-size="22" font-weight="800">Workflow</text>
+      <text class="mono" x="24" y="78" fill="#BAE6FD" font-size="16">review</text>
+      <text class="mono" x="106" y="78" fill="#E5E7EB" font-size="16">-&gt;</text>
+      <text class="mono" x="140" y="78" fill="#BBF7D0" font-size="16">tests</text>
+      <text class="mono" x="24" y="116" fill="#FDE68A" font-size="16">suggest patch</text>
+      <text class="mono" x="24" y="154" fill="#E5E7EB" font-size="16">validate with pytest</text>
+      <rect x="24" y="174" width="210" height="24" rx="12" fill="#1E293B"/>
+      <text class="sans" x="42" y="192" fill="#CBD5E1" font-size="13" font-weight="700">no blind file writes</text>
+    </g>
+    <g transform="translate(0 366)">
+      <rect width="188" height="42" rx="21" fill="#082F49" stroke="#38BDF8"/>
+      <text class="sans" x="24" y="27" fill="#E0F2FE" font-size="15" font-weight="800">repo Q&amp;A</text>
+      <rect x="208" width="188" height="42" rx="21" fill="#052E16" stroke="#22C55E"/>
+      <text class="sans" x="232" y="27" fill="#DCFCE7" font-size="15" font-weight="800">code review</text>
+      <rect x="416" width="188" height="42" rx="21" fill="#451A03" stroke="#F59E0B"/>
+      <text class="sans" x="440" y="27" fill="#FEF3C7" font-size="15" font-weight="800">test generation</text>
+      <rect x="624" width="188" height="42" rx="21" fill="#312E81" stroke="#818CF8"/>
+      <text class="sans" x="648" y="27" fill="#E0E7FF" font-size="15" font-weight="800">patch suggestion</text>
+      <rect x="832" width="232" height="42" rx="21" fill="#3F1D2A" stroke="#FB7185"/>
+      <text class="sans" x="856" y="27" fill="#FFE4E6" font-size="15" font-weight="800">sandboxed tools</text>
+    </g>
+  </g>
+</svg>

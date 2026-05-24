@@ -1,0 +1,21 @@
+<svg width="1280" height="614" viewBox="0 0 1280 614" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="614" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#07111F"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    </style>
+  </defs>
+  <rect width="1280" height="614" rx="26" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1278" height="612" rx="25" stroke="#334155" stroke-width="2"/>
+  <rect x="0" y="0" width="1280" height="74" rx="26" fill="#0F172A"/>
+  <circle cx="38" cy="37" r="8" fill="#F87171"/>
+  <circle cx="64" cy="37" r="8" fill="#FBBF24"/>
+  <circle cx="90" cy="37" r="8" fill="#34D399"/>
+  <text x="126" y="44" class="sans" font-size="22" font-weight="800" fill="#F8FAFC">Validation</text>
+  <text x="1042" y="44" class="sans" font-size="14" font-weight="700" fill="#94A3B8">RepoPilot Mini Demo</text>
+  <text x="36" y="110" class="mono" font-size="17" fill="#93C5FD">$ python -m pytest tests --basetemp .pytest-tmp</text><text x="36" y="132" class="mono" font-size="17" fill="#D1D5DB"></text><text x="36" y="154" class="mono" font-size="17" fill="#D1D5DB">============================= test session starts =============================</text><text x="36" y="176" class="mono" font-size="17" fill="#D1D5DB">platform win32 -- Python 3.12.10, pytest-9.0.3, pluggy-1.6.0</text><text x="36" y="198" class="mono" font-size="17" fill="#D1D5DB">rootdir: C:\Users\86139\Desktop\AI-Coding-Agent-Study\repopilot-mini</text><text x="36" y="220" class="mono" font-size="17" fill="#D1D5DB">plugins: anyio-4.13.0</text><text x="36" y="242" class="mono" font-size="17" fill="#D1D5DB">collected 7 items</text><text x="36" y="264" class="mono" font-size="17" fill="#D1D5DB"></text><text x="36" y="286" class="mono" font-size="17" fill="#D1D5DB">tests\test_tools.py EEEEEEE                                              [100%]</text><text x="36" y="308" class="mono" font-size="17" fill="#D1D5DB"></text><text x="36" y="330" class="mono" font-size="17" fill="#D1D5DB">=================================== ERRORS ====================================</text><text x="36" y="352" class="mono" font-size="17" fill="#D1D5DB">_____________ ERROR at setup of test_read_file_reads_project_file _____________</text><text x="36" y="374" class="mono" font-size="17" fill="#D1D5DB"></text><text x="36" y="396" class="mono" font-size="17" fill="#D1D5DB">path = &#x27;\\\\?\\C:\\Users\\86139\\Desktop\\AI-Coding-Agent-Study\\repopilot-mini\\.pytest-tmp&#x27;</text><text x="36" y="418" class="mono" font-size="17" fill="#D1D5DB">onexc = functools.partial(&lt;function on_rm_rf_error at 0x0000022B28001DA0&gt;, </text><text x="36" y="440" class="mono" font-size="17" fill="#D1D5DB">start_path=WindowsPath(&#x27;//?/C:/Users/86139/Desktop/AI-Coding-Agent-Study/repopilot-mini/.pytest-</text><text x="36" y="462" class="mono" font-size="17" fill="#D1D5DB">tmp&#x27;))</text><text x="36" y="484" class="mono" font-size="17" fill="#D1D5DB"></text><text x="36" y="506" class="mono" font-size="17" fill="#D1D5DB"></text><text x="36" y="528" class="mono" font-size="17" fill="#D1D5DB">... output truncated for README screenshot ...</text><text x="36" y="550" class="mono" font-size="17" fill="#D1D5DB"></text><text x="36" y="572" class="mono" font-size="17" fill="#D1D5DB">ERROR tests/test_tools.py::test_search_code_rejects_outside_root - Permission...</text><text x="36" y="594" class="mono" font-size="17" fill="#D1D5DB">======================== 9 warnings, 7 errors in 0.23s ========================</text>
+</svg>
