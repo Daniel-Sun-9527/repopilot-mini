@@ -76,7 +76,8 @@ python -m pip install -r requirements.txt
 ```
 
 ```powershell
-cd C:\Users\86139\Desktop\AI-Coding-Agent-Study\repopilot-mini
+git clone https://github.com/Daniel-Sun-9527/repopilot-mini.git
+cd repopilot-mini
 Copy-Item .env.example .env
 ```
 
@@ -137,7 +138,3 @@ Prompt는 모델을 유도하고, 코드는 안전을 강제한다.
 ## Demo
 
 자세한 데모는 [Demo Cases](docs/demo-cases.md)를 참고하세요.
-
-## Resume Bullet
-
-> Built RepoPilot Mini, a CLI AI Coding Agent for enterprise development workflows. Implemented DeepSeek-based tool routing, multi-step agent loops, sandboxed repository tools, structured code review, unit test generation, and patch suggestion with traceable tool calls and pytest validation.

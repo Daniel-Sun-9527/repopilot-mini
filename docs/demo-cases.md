@@ -1,6 +1,6 @@
 # Demo Cases
 
-Use these demos to present RepoPilot Mini in a portfolio, interview, or README walkthrough.
+Use these demos to present RepoPilot Mini in a README walkthrough, project demo, or engineering review.
 
 ## Demo 1: Repository Question Answering
 
@@ -113,7 +113,7 @@ What to say:
 
 > The model is not trusted with unrestricted filesystem access. Tools enforce a root sandbox in code.
 
-## Interview Narrative
+## Demo Narrative
 
 Use this sequence:
 
@@ -127,4 +127,3 @@ Use this sequence:
 One-sentence pitch:
 
 > RepoPilot Mini is a compact AI Coding Agent that turns repository inspection, review, test generation, and patch suggestion into a traceable CLI workflow with explicit safety boundaries.
-

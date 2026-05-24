@@ -12,7 +12,7 @@
 [![Tests](https://img.shields.io/badge/Tests-pytest-0A7EA4?style=for-the-badge)](#)
 [![Safety](https://img.shields.io/badge/Safety-Sandboxed_Tools-16A34A?style=for-the-badge)](#)
 
-RepoPilot Mini 是一个学习导向的 AI Coding Agent 项目，面向企业研发流程。它不追求和通用 Coding Agent 拼模型能力，而是强调动作可追踪、回答有证据、工具调用有边界，适合用于求职项目展示和面试讲解。
+RepoPilot Mini 是一个学习导向的 AI Coding Agent 项目，面向企业研发流程。它不追求和通用 Coding Agent 拼模型能力，而是强调动作可追踪、回答有证据、工具调用有边界，适合本地代码仓库自动化和工程流程演示。
 
 ```text
 代码问答 -> 检查文件 -> 发现风险 -> 生成测试 -> 建议补丁 -> 验证结果
@@ -31,7 +31,7 @@ RepoPilot Mini 是一个学习导向的 AI Coding Agent 项目，面向企业研
 
 ## 为什么做这个项目
 
-很多通用 Coding Agent 很强，但求职项目更需要展示工程判断力。RepoPilot Mini 重点展示：
+很多通用 Coding Agent 很强，但可靠的代码仓库自动化不只是调用模型。RepoPilot Mini 重点展示：
 
 - 如何把工具暴露给 LLM
 - 如何在执行前校验工具调用
@@ -86,7 +86,8 @@ python -m pip install -r requirements.txt
 ```
 
 ```powershell
-cd C:\Users\86139\Desktop\AI-Coding-Agent-Study\repopilot-mini
+git clone https://github.com/Daniel-Sun-9527/repopilot-mini.git
+cd repopilot-mini
 Copy-Item .env.example .env
 ```
 
@@ -174,6 +175,3 @@ repopilot-mini/
     demo-cases.md
 ```
 
-## 简历描述
-
-> 实现 RepoPilot Mini，一个面向企业研发流程的 CLI AI Coding Agent。基于 DeepSeek 构建工具路由、多步 Agent Loop、项目根目录沙箱工具、结构化代码审查、单测生成和补丁建议，并通过工具调用轨迹和 pytest 验证形成可审计闭环。

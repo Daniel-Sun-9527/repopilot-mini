@@ -12,7 +12,7 @@
 [![Tests](https://img.shields.io/badge/Tests-pytest-0A7EA4?style=for-the-badge)](#)
 [![Safety](https://img.shields.io/badge/Safety-Sandboxed_Tools-16A34A?style=for-the-badge)](#)
 
-RepoPilot Mini is a learning-first AI Coding Agent built for enterprise software workflows. It is not trying to out-code general agents. Its focus is narrower: make every action inspectable, evidence-based, and safe enough to discuss in a real engineering interview.
+RepoPilot Mini is a learning-first AI Coding Agent built for enterprise software workflows. It is not trying to out-code general agents. Its focus is narrower: make every action inspectable, evidence-based, and safe for local repository workflows.
 
 ```text
 Ask code questions -> inspect files -> review risks -> generate tests -> suggest patch -> validate
@@ -31,7 +31,7 @@ Ask code questions -> inspect files -> review risks -> generate tests -> suggest
 
 ## Why This Exists
 
-General coding agents are powerful, but interview projects need to show engineering judgment, not just model access. RepoPilot Mini demonstrates the core system design behind coding agents:
+General coding agents are powerful, but reliable repository automation needs more than model access. RepoPilot Mini demonstrates the core system design behind coding agents:
 
 - how tools are exposed to an LLM
 - how tool calls are validated before execution
@@ -96,7 +96,8 @@ python -m pip install -r requirements.txt
 ```
 
 ```powershell
-cd C:\Users\86139\Desktop\AI-Coding-Agent-Study\repopilot-mini
+git clone https://github.com/Daniel-Sun-9527/repopilot-mini.git
+cd repopilot-mini
 Copy-Item .env.example .env
 ```
 
@@ -236,7 +237,7 @@ repopilot-mini/
     demo-cases.md
 ```
 
-## Interview Positioning
+## Project Positioning
 
 RepoPilot Mini is a compact version of an enterprise AI Coding Agent:
 
@@ -246,10 +247,6 @@ RepoPilot Mini is a compact version of an enterprise AI Coding Agent:
 - It can generate unit test plans and pytest examples.
 - It can suggest reviewable patches without automatically applying them.
 - It demonstrates safety thinking: whitelist, sandbox, trace, max steps, validation.
-
-Resume bullet:
-
-> Built RepoPilot Mini, a CLI AI Coding Agent for enterprise development workflows. Implemented DeepSeek-based tool routing, multi-step agent loops, sandboxed repository tools, structured code review, unit test generation, and patch suggestion with traceable tool calls and pytest validation.
 
 ## Design References
 
